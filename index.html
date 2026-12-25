@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>World Hangout Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>World Hangout Planner</h1>
+    <p>Find the perfect time to hang out with friends around the world!</p>
+    <section id="host-container"></section>
+    <section class="clock-container"></section>
+
+<div class="city-form" id="city-form">
+    <h2>Add a friend</h2>
+
+    <label for="friend-name">Friend's Name</label>
+    <input type="text" id="friend-name" placeholder="Enter a name">
+
+    <label for="city-name">Search for a City</label>
+    <input type="text" id="city-name" placeholder="Start typing a city...">
+
+    <div id="city-suggestions"></div>
+
+    <button id="submit-city" type="button">Add to Group</button>
+    <button id="cancel-city" type="button">Cancel</button>
+
+</div>
+
+<div class="add-city-container">
+
+<button id="add-city-button">
+    +Add a city
+</button>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
